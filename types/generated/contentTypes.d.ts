@@ -459,9 +459,12 @@ export interface ApiUserResumeUserResume extends Struct.CollectionTypeSchema {
     email: Schema.Attribute.String;
     experience: Schema.Attribute.JSON;
     firstName: Schema.Attribute.String;
-    jobTitle: Schema.Attribute.String;
+    github: Schema.Attribute.String;
+    jobDescription: Schema.Attribute.Text;
+    jobRole: Schema.Attribute.String;
     json: Schema.Attribute.JSON;
     lastName: Schema.Attribute.String;
+    linkedin: Schema.Attribute.String;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<
       'oneToMany',
@@ -469,9 +472,10 @@ export interface ApiUserResumeUserResume extends Struct.CollectionTypeSchema {
     > &
       Schema.Attribute.Private;
     phone: Schema.Attribute.String;
+    portfolio: Schema.Attribute.String;
     publishedAt: Schema.Attribute.DateTime;
     resumeId: Schema.Attribute.String;
-    summary: Schema.Attribute.Blocks;
+    summary: Schema.Attribute.Text;
     themeColor: Schema.Attribute.String;
     title: Schema.Attribute.String;
     updatedAt: Schema.Attribute.DateTime;

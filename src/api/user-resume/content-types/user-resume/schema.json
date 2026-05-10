@@ -29,8 +29,11 @@
     "lastName": {
       "type": "string"
     },
-    "jobTitle": {
+    "jobRole": {
       "type": "string"
+    },
+    "jobDescription": {
+      "type": "text"
     },
     "address": {
       "type": "string"
@@ -44,8 +47,17 @@
     "email": {
       "type": "string"
     },
+    "linkedin": {
+      "type": "string"
+    },
+    "github": {
+      "type": "string"
+    },
+    "portfolio": {
+      "type": "string"
+    },
     "summary": {
-      "type": "blocks"
+      "type": "text"
     },
     "experience": {
       "type": "json"
